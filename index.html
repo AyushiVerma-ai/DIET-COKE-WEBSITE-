@@ -1,0 +1,1055 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diet Coke — Crisp Taste. Zero Sugar.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        // Diet Coke Can — Core Palette
+        'coke-black': '#000000',
+        'coke-red': '#F70000',
+        'silver-light': '#E6E6E5',
+        'silver-mid': '#A7A7A7',
+        'silver-dark': '#7D7C7C',
+        'cola-amber': '#7D7C7C',
+        'silver-mist': '#E6E6E5',
+
+        // Mapped Semantic Tokens
+        'light-primary': '#F70000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#F70000',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#7D7C7C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E6E6E5',
+        'light-on-secondary-container': '#000000',
+        'light-tertiary': '#000000',
+        'light-on-tertiary': '#E6E6E5',
+        'light-tertiary-container': '#A7A7A7',
+        'light-on-tertiary-container': '#000000',
+        'light-error': '#F70000',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#E6E6E5',
+        'light-on-background': '#000000',
+        'light-surface': '#E6E6E5',
+        'light-surface-dim': '#A7A7A7',
+        'light-surface-bright': '#F4F4F3',
+        'light-surface-container-lowest': '#F4F4F3',
+        'light-surface-container-low': '#ECECEB',
+        'light-surface-container': '#DFDFDE',
+        'light-surface-container-high': '#CECECD',
+        'light-surface-container-highest': '#A7A7A7',
+        'light-on-surface': '#000000',
+        'light-surface-variant': '#DFDFDE',
+        'light-on-surface-variant': '#4E4E4E',
+        'light-outline': '#7D7C7C',
+        'light-outline-variant': '#A7A7A7',
+        'light-inverse-surface': '#000000',
+        'light-inverse-on-surface': '#E6E6E5',
+        'light-inverse-primary': '#F70000',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,600;0,700;0,800;1,600;1,700;1,800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --coke-black: #000000;
+      --coke-red: #F70000;
+      --silver-light: #E6E6E5;
+      --silver-mid: #A7A7A7;
+      --silver-dark: #7D7C7C;
+    }
+
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Floating Frosted Silver Glass Navigation Bar */
+    .glass-nav {
+      background: linear-gradient(
+        135deg,
+        rgba(230, 230, 229, 0.56) 0%,
+        rgba(255, 255, 255, 0.36) 48%,
+        rgba(167, 167, 167, 0.34) 100%
+      );
+      backdrop-filter: blur(22px) saturate(165%);
+      -webkit-backdrop-filter: blur(22px) saturate(165%);
+      border: 1px solid rgba(255, 255, 255, 0.68);
+      box-shadow:
+        0 14px 36px rgba(0, 0, 0, 0.14),
+        inset 0 1px 0 rgba(255, 255, 255, 0.88),
+        inset 0 -1px 0 rgba(125, 124, 124, 0.28);
+      color: #000000;
+      transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, color 0.35s ease;
+    }
+
+    .glass-nav.is-dark {
+      background: linear-gradient(
+        135deg,
+        rgba(0, 0, 0, 0.58) 0%,
+        rgba(60, 60, 60, 0.42) 50%,
+        rgba(125, 124, 124, 0.28) 100%
+      );
+      border-color: rgba(230, 230, 229, 0.26);
+      box-shadow:
+        0 14px 36px rgba(0, 0, 0, 0.38),
+        inset 0 1px 0 rgba(230, 230, 229, 0.28);
+      color: #E6E6E5;
+    }
+
+    .glass-nav-link {
+      color: rgba(0, 0, 0, 0.78);
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+    .glass-nav-link:hover {
+      color: #F70000;
+      background-color: rgba(255, 255, 255, 0.42);
+    }
+    .glass-nav.is-dark .glass-nav-link {
+      color: rgba(230, 230, 229, 0.86);
+    }
+    .glass-nav.is-dark .glass-nav-link:hover {
+      color: #FFFFFF;
+      background-color: rgba(230, 230, 229, 0.14);
+    }
+
+    /* Brushed Metallic Silver Surfaces */
+    .silver-surface {
+      background: linear-gradient(
+        145deg,
+        #E6E6E5 0%,
+        #F0F0EF 24%,
+        #D5D5D4 56%,
+        #E6E6E5 82%,
+        #CBCBCA 100%
+      );
+    }
+    .silver-surface-soft {
+      background: linear-gradient(
+        180deg,
+        #E6E6E5 0%,
+        #ECECEB 45%,
+        #DCDCDC 100%
+      );
+    }
+    .silver-card {
+      background: linear-gradient(
+        155deg,
+        rgba(248, 248, 247, 0.94) 0%,
+        rgba(230, 230, 229, 0.92) 60%,
+        rgba(216, 216, 215, 0.92) 100%
+      );
+      border: 1px solid rgba(167, 167, 167, 0.75);
+      box-shadow:
+        0 6px 20px rgba(0, 0, 0, 0.05),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    }
+    .silver-card:hover {
+      border-color: #7D7C7C;
+      box-shadow:
+        0 10px 28px rgba(0, 0, 0, 0.09),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+
+    /* Full-bleed sticky scroll canvas */
+    .scroll-stage-sticky {
+      transform: translateZ(0);
+      will-change: transform;
+    }
+    #scroll-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      transform: translateZ(0);
+      will-change: contents;
+    }
+
+    /* Subtle silver edge scrims that keep the centered can crystal clear */
+    .stage-scrim {
+      background:
+        linear-gradient(180deg, rgba(230, 230, 229, 0.34) 0%, transparent 24%, transparent 78%, rgba(230, 230, 229, 0.22) 100%),
+        linear-gradient(90deg, rgba(230, 230, 229, 0.48) 0%, transparent 34%, transparent 66%, rgba(230, 230, 229, 0.40) 100%);
+    }
+
+    /* Scroll-linked editorial text layers */
+    .scroll-beat {
+      position: absolute;
+      z-index: 20;
+      pointer-events: none;
+      opacity: 0;
+      will-change: opacity, transform;
+    }
+    .scroll-beat a,
+    .scroll-beat button {
+      pointer-events: auto;
+    }
+
+    .text-glow {
+      text-shadow: 0 2px 26px rgba(230, 230, 229, 0.9);
+    }
+
+    .scroll-cue-line {
+      animation: cuePulse 1.9s ease-in-out infinite;
+      transform-origin: top;
+    }
+    @keyframes cuePulse {
+      0%, 100% { transform: scaleY(0.5); opacity: 0.45; }
+      50% { transform: scaleY(1); opacity: 1; }
+    }
+
+    @media (max-width: 1023px) {
+      .beat-edge-mobile {
+        top: auto !important;
+        bottom: 28px !important;
+        left: 20px !important;
+        right: 20px !important;
+        max-width: none !important;
+        padding: 18px 22px;
+        border-radius: 18px;
+        background: linear-gradient(135deg, rgba(230, 230, 229, 0.84), rgba(255, 255, 255, 0.72));
+        border: 1px solid rgba(167, 167, 167, 0.8);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+      }
+      .beat-edge-mobile .text-glow {
+        text-shadow: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .scroll-cue-line { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-silver-light text-coke-black font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Floating Frosted Glass Navigation Bar -->
+  <header id="site-header" class="glass-nav fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[min(1240px,calc(100%-28px))] rounded-full">
+    <div class="px-gutter-lg py-2.5 flex items-center justify-between gap-gutter-lg">
+      <a href="#top" class="inline-flex items-baseline gap-gutter-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coke-red rounded-full px-1">
+        <span class="font-display italic font-bold text-headline-md text-coke-red">Diet</span>
+        <span class="font-display font-extrabold text-headline-md text-coke-red tracking-tight">Coke</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xs">
+        <a href="#craft" class="glass-nav-link px-4 py-1.5 rounded-full font-label text-label-lg">The Craft</a>
+        <a href="#flavors" class="glass-nav-link px-4 py-1.5 rounded-full font-label text-label-lg">Flavors</a>
+        <a href="#nutrition" class="glass-nav-link px-4 py-1.5 rounded-full font-label text-label-lg">Nutrition</a>
+        <a href="#heritage" class="glass-nav-link px-4 py-1.5 rounded-full font-label text-label-lg">Since 1982</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: button-with-icon -->
+        <a href="#finder" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2 rounded-full bg-coke-red text-white font-label text-label-lg transition-colors duration-state-change hover:bg-coke-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coke-red focus-visible:ring-offset-2 shadow-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+          <span data-design-text-token="label-lg">Find Near You</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+
+    <!-- Full-Bleed Scroll Background Animation (extends right behind the glass navbar) -->
+    <section id="scroll-hero" class="relative h-[420vh] bg-silver-light border-b border-silver-mid" aria-label="Diet Coke falling and splashing experience">
+      <div id="scroll-hero-sticky" class="scroll-stage-sticky sticky top-0 h-[100svh] w-full overflow-hidden">
+
+        <!-- Full-bleed background canvas -->
+        <canvas id="scroll-canvas"></canvas>
+
+        <!-- Soft silver edge scrims -->
+        <div class="stage-scrim pointer-events-none absolute inset-0 z-10" aria-hidden="true"></div>
+
+        <!-- Beat 1: Opening Hero Copy (upper silver sky) -->
+        <div data-beat="intro" class="scroll-beat top-[16%] lg:top-[18%] left-1/2 w-[min(780px,90vw)] text-center flex flex-col items-center gap-gutter-md">
+          <span class="font-label text-label-sm uppercase text-coke-red tracking-[0.22em]">NO SUGAR · NO CALORIES · CRISP TASTE</span>
+          <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-coke-black text-glow text-balance">
+            Iconic Crispness. <span class="italic text-coke-red">Zero</span> Compromise.
+          </h1>
+          <p class="font-body text-body-md lg:text-body-lg text-black/80 max-w-xl text-glow text-pretty">
+            Chilled brushed silver meets unmistakable sparkling cola character—crafted for everyday refreshment.
+          </p>
+          <div class="mt-2 flex flex-col items-center gap-1.5" aria-hidden="true">
+            <span class="font-label text-[11px] font-semibold uppercase tracking-[0.24em] text-silver-dark">Scroll</span>
+            <span class="scroll-cue-line w-px h-8 bg-gradient-to-b from-coke-red to-transparent"></span>
+          </div>
+        </div>
+
+        <!-- Beat 2: Free Fall (left margin) -->
+        <div data-beat="fall" class="scroll-beat beat-edge-mobile left-[clamp(24px,5vw,76px)] top-1/2 max-w-[330px] flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase text-coke-red tracking-[0.2em]">Zero Sugar · Zero Calories</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-display-md text-coke-black text-glow text-balance">
+            Chilled Before <span class="italic text-coke-red">Impact.</span>
+          </h2>
+          <p class="font-body text-body-md text-black/80 text-glow text-pretty">
+            Fine condensation and brushed silver aluminum drop straight toward the mirror-black cola horizon.
+          </p>
+        </div>
+
+        <!-- Beat 3: Peak Splash Crown (left + right margins framing splash) -->
+        <div data-beat="splash" class="scroll-beat beat-edge-mobile left-[clamp(24px,5vw,76px)] top-1/2 max-w-[330px] flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase text-silver-dark tracking-[0.2em]">The Anatomy of Crisp</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-display-md text-coke-black text-glow text-balance">
+            Balanced <span class="italic text-coke-red">Effervescence.</span>
+          </h2>
+          <p class="font-body text-body-md text-black/80 text-glow text-pretty">
+            Bright citrus notes, subtle cola depth, and lively fine-bubble carbonation suspended mid-air.
+          </p>
+        </div>
+
+        <div data-beat="splash-right" class="scroll-beat hidden lg:flex flex-col items-end gap-gutter-lg right-[clamp(28px,5vw,76px)] top-1/2 text-right">
+          <div class="flex flex-col items-end">
+            <span class="font-mono text-display-md font-semibold text-coke-black text-glow tabular-nums leading-none">0g</span>
+            <span class="font-label text-label-sm uppercase text-silver-dark tracking-[0.18em] mt-1">Sugar</span>
+          </div>
+          <div class="w-10 h-px bg-silver-dark/60"></div>
+          <div class="flex flex-col items-end">
+            <span class="font-mono text-display-md font-semibold text-coke-black text-glow tabular-nums leading-none">0</span>
+            <span class="font-label text-label-sm uppercase text-silver-dark tracking-[0.18em] mt-1">Calories</span>
+          </div>
+          <div class="w-10 h-px bg-silver-dark/60"></div>
+          <div class="flex flex-col items-end">
+            <span class="font-mono text-headline-lg font-semibold text-coke-red text-glow tabular-nums leading-none">330 ml</span>
+            <span class="font-label text-label-sm uppercase text-silver-dark tracking-[0.18em] mt-1">Serving</span>
+          </div>
+        </div>
+
+        <!-- Beat 4: Settled Stillness + Primary CTAs -->
+        <div data-beat="still" class="scroll-beat beat-edge-mobile left-[clamp(24px,5vw,76px)] top-1/2 max-w-[350px] flex flex-col gap-gutter-md">
+          <span class="font-label text-label-sm uppercase text-coke-red tracking-[0.2em]">Since 1982</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-display-md text-coke-black text-glow text-balance">
+            Unmistakably <span class="italic text-coke-red">Diet Coke.</span>
+          </h2>
+          <p class="font-body text-body-md text-black/80 text-glow text-pretty">
+            As the splash settles back into quiet ripples, crisp silver refreshment awaits.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-1">
+            <a href="#flavors" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-coke-red text-white font-label text-label-lg transition-colors duration-state-change hover:bg-coke-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coke-red focus-visible:ring-offset-2 shadow-sm">
+              Explore Flavors
+            </a>
+            <a href="#nutrition" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-silver-light/85 backdrop-blur-md text-coke-black border border-silver-mid font-label text-label-lg transition-colors duration-state-change hover:bg-coke-black hover:text-silver-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coke-red focus-visible:ring-offset-2">
+              View Nutrition
+            </a>
+          </div>
+        </div>
+
+        <!-- Hairline bottom scroll progress accent -->
+        <div class="pointer-events-none absolute inset-x-0 bottom-0 z-30 h-[3px] bg-black/15" aria-hidden="true">
+          <div id="scroll-progress-bar" class="h-full w-0 bg-gradient-to-r from-coke-black via-coke-red to-silver-mid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Craft & Brushed Silver Section -->
+    <section id="craft" class="silver-surface border-b border-silver-mid">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+        <div class="lg:col-span-6">
+          <div class="silver-card rounded-xl overflow-hidden p-1.5">
+            <img src="images/image_1.png" alt="Crystal-clear highball glass filled with sparkling Diet Coke over ice cubes" class="w-full h-96 object-cover rounded-[18px]">
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-silver-dark tracking-[0.16em]">THE ANATOMY OF CRISP</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-coke-black text-balance">
+              Balanced Effervescence in Every Pour
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+              Unlike sweet-forward colas, Diet Coke is formulated for a lighter, drier finish—letting bright citrus notes, subtle caramel depth, and fine-bubble carbonation take center stage.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 gap-gutter-md">
+            <div class="silver-card rounded-lg p-gutter-lg flex items-start gap-gutter-md transition-all duration-state-change">
+              <span class="material-symbols-outlined text-coke-red text-headline-md shrink-0" aria-hidden="true">bubble_chart</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-coke-black">High-Sparkle Carbonation</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Crisp effervescence engineered to stay lively from the first crack of the tab to the final sip over ice.</p>
+              </div>
+            </div>
+
+            <div class="silver-card rounded-lg p-gutter-lg flex items-start gap-gutter-md transition-all duration-state-change">
+              <span class="material-symbols-outlined text-silver-dark text-headline-md shrink-0" aria-hidden="true">ac_unit</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-coke-black">Brushed-Silver Chill</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">100% recyclable aluminum cans cool rapidly and shield the botanical cola blend from light.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flavors Lineup Section -->
+    <section id="flavors" class="silver-surface-soft border-b border-silver-mid">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-section flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-end gap-gutter-lg">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-coke-red tracking-[0.16em]">THE LINEUP</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-coke-black text-balance">
+              Classic Silver, Three Ways to Refresh
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Every Diet Coke variety keeps zero sugar and zero calories at its core, whether you reach for the original icon or a subtle fruit twist.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <div class="lg:col-span-5 silver-card rounded-xl overflow-hidden p-1.5">
+            <img src="images/image_2.png" alt="Chilled brushed-aluminum Diet Coke cans beside fresh dark cherries and lime" class="w-full h-full min-h-72 object-cover rounded-[18px]">
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="silver-card h-full rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md transition-all duration-state-change">
+              <div class="flex flex-col gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-coke-red">ORIGINAL</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-coke-black">Diet Coke Classic</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  The unmistakable dry-crisp cola profile that defined an icon since 1982.
+                </p>
+              </div>
+              <div class="pt-gutter-sm border-t border-silver-mid flex items-center justify-between">
+                <span class="font-mono text-mono-md text-coke-black tabular-nums">0 kcal</span>
+                <span class="w-3 h-3 rounded-full bg-coke-red" aria-hidden="true"></span>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="silver-card h-full rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md transition-all duration-state-change">
+              <div class="flex flex-col gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-coke-black">ORCHARD TWIST</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-coke-black">Diet Coke Cherry</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Crisp sparkling cola layered with smooth, rich dark-cherry aroma.
+                </p>
+              </div>
+              <div class="pt-gutter-sm border-t border-silver-mid flex items-center justify-between">
+                <span class="font-mono text-mono-md text-coke-black tabular-nums">0 kcal</span>
+                <span class="w-3 h-3 rounded-full bg-coke-black" aria-hidden="true"></span>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="silver-card h-full rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md transition-all duration-state-change">
+              <div class="flex flex-col gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-silver-dark">CITRUS LIFT</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-coke-black">Diet Coke Lime</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Bright, zesty lime essence for an extra-clean finish over crushed ice.
+                </p>
+              </div>
+              <div class="pt-gutter-sm border-t border-silver-mid flex items-center justify-between">
+                <span class="font-mono text-mono-md text-coke-black tabular-nums">0 kcal</span>
+                <span class="w-3 h-3 rounded-full bg-silver-dark" aria-hidden="true"></span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Nutrition & Ingredients Section -->
+    <section id="nutrition" class="silver-surface border-b border-silver-mid">
+      <div class="max-w-5xl mx-auto px-gutter-lg py-section flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase text-coke-red tracking-[0.16em]">TRANSPARENCY</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-coke-black text-balance">
+            Nutrition, Ingredients &amp; Formats
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+            Everything inside every chilled silver can—no guesswork, no hidden sugars.
+          </p>
+        </div>
+
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-md">
+          <div role="tablist" aria-label="Product details" class="inline-flex flex-wrap items-center gap-gutter-xs p-1 rounded-full bg-silver-light/80 backdrop-blur-md border border-silver-mid w-fit shadow-sm">
+            <button role="tab" id="tab-nutrition" aria-selected="true" aria-controls="panel-nutrition" tabindex="0" class="px-gutter-lg py-gutter-sm rounded-full bg-coke-red text-white font-label text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coke-red">
+              <span data-design-text-token="label-lg">Nutrition Facts</span>
+            </button>
+            <button role="tab" id="tab-ingredients" aria-selected="false" aria-controls="panel-ingredients" tabindex="-1" class="px-gutter-lg py-gutter-sm rounded-full text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change hover:text-coke-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coke-red">
+              <span data-design-text-token="label-lg">Ingredients</span>
+            </button>
+            <button role="tab" id="tab-formats" aria-selected="false" aria-controls="panel-formats" tabindex="-1" class="px-gutter-lg py-gutter-sm rounded-full text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change hover:text-coke-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coke-red">
+              <span data-design-text-token="label-lg">Can Formats</span>
+            </button>
+          </div>
+
+          <div role="tabpanel" id="panel-nutrition" aria-labelledby="tab-nutrition" tabindex="0" class="silver-card rounded-xl p-gutter-xl">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-start">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm uppercase text-silver-dark">Serving Size: 1 Can (355 ml)</span>
+                <div class="flex items-baseline justify-between border-b-2 border-coke-black pb-gutter-sm">
+                  <span class="font-headline text-headline-md text-coke-black">Calories</span>
+                  <span class="font-mono text-headline-lg text-coke-red tabular-nums">0</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Not a significant source of saturated fat, trans fat, cholesterol, dietary fiber, vitamin D, calcium, iron, or potassium.
+                </p>
+              </div>
+
+              <dl class="divide-y divide-silver-mid font-mono text-mono-md tabular-nums">
+                <div class="py-gutter-sm flex items-center justify-between">
+                  <dt class="text-coke-black">Total Fat</dt>
+                  <dd class="text-coke-black">0g (0% DV)</dd>
+                </div>
+                <div class="py-gutter-sm flex items-center justify-between">
+                  <dt class="text-coke-black">Sodium</dt>
+                  <dd class="text-coke-black">40mg (2% DV)</dd>
+                </div>
+                <div class="py-gutter-sm flex items-center justify-between">
+                  <dt class="text-coke-black">Total Carbohydrate</dt>
+                  <dd class="text-coke-black">0g (0% DV)</dd>
+                </div>
+                <div class="py-gutter-sm flex items-center justify-between">
+                  <dt class="text-coke-black">Total Sugars</dt>
+                  <dd class="text-coke-red font-semibold">0g</dd>
+                </div>
+                <div class="py-gutter-sm flex items-center justify-between">
+                  <dt class="text-coke-black">Protein</dt>
+                  <dd class="text-coke-black">0g</dd>
+                </div>
+                <div class="py-gutter-sm flex items-center justify-between">
+                  <dt class="text-coke-black">Caffeine</dt>
+                  <dd class="text-coke-black">46mg</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-ingredients" aria-labelledby="tab-ingredients" tabindex="0" hidden="" class="silver-card rounded-xl p-gutter-xl">
+            <div class="flex flex-col gap-gutter-md">
+              <h3 class="font-title text-title-lg text-coke-black">Full Ingredient List</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+                Carbonated Water, Caramel Color, Aspartame, Phosphoric Acid, Potassium Benzoate (to protect taste), Natural Flavors, Citric Acid, Caffeine.
+              </p>
+              <p class="font-label text-label-sm uppercase text-silver-dark">
+                PHENYLKETONURICS: CONTAINS PHENYLALANINE
+              </p>
+            </div>
+          </div>
+
+          <div role="tabpanel" id="panel-formats" aria-labelledby="tab-formats" tabindex="0" hidden="" class="silver-card rounded-xl p-gutter-xl">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+              <div class="p-gutter-md rounded-lg bg-silver-light border border-silver-mid flex flex-col gap-gutter-xs">
+                <span class="font-mono text-title-lg text-coke-red tabular-nums">330 ml</span>
+                <span class="font-title text-title-md text-coke-black">Slim Single Can</span>
+                <span class="font-body text-body-md text-light-on-surface-variant">Grab-and-go chilled refreshment.</span>
+              </div>
+              <div class="p-gutter-md rounded-lg bg-silver-light border border-silver-mid flex flex-col gap-gutter-xs">
+                <span class="font-mono text-title-lg text-coke-red tabular-nums">12 × 355 ml</span>
+                <span class="font-title text-title-md text-coke-black">Fridge Pack</span>
+                <span class="font-body text-body-md text-light-on-surface-variant">Stackable dispenser carton for home.</span>
+              </div>
+              <div class="p-gutter-md rounded-lg bg-silver-light border border-silver-mid flex flex-col gap-gutter-xs">
+                <span class="font-mono text-title-lg text-coke-red tabular-nums">24 × 355 ml</span>
+                <span class="font-title text-title-md text-coke-black">Case Pack</span>
+                <span class="font-body text-body-md text-light-on-surface-variant">Built for gatherings and offices.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Heritage & Lifestyle Jet-Black Band -->
+    <section id="heritage" class="bg-coke-black text-silver-light border-b border-silver-dark/40">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <span class="font-label text-label-sm uppercase text-coke-red tracking-[0.18em]">SINCE 1982</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-silver-light text-balance">
+            An Everyday Ritual in Brushed Silver
+          </h2>
+          <p class="font-body text-body-md text-silver-mid max-w-prose text-pretty">
+            Introduced in 1982 as a bold departure from the classic red-and-white palette, the silver Diet Coke can became an instant design icon—celebrated for its crisp taste and effortless presence at desks, studios, and dinner tables alike.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="rounded-xl overflow-hidden border border-silver-dark/50 shadow-2xl">
+            <img src="images/image_3.png" alt="Chilled Diet Coke silver can resting on a modern brushed-steel table next to a glass of ice" class="w-full h-80 object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store & Pack Finder CTA -->
+    <section id="finder" class="silver-surface-soft border-b border-silver-mid">
+      <div class="max-w-4xl mx-auto px-gutter-lg py-section text-center flex flex-col items-center gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm items-center">
+          <span class="font-label text-label-sm uppercase text-coke-red tracking-[0.18em]">READY TO CHILL</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-coke-black text-balance">
+            Find Diet Coke Near You
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+            Enter your city or postal code to check nearby grocers, convenience stores, and chilled multipack stockists.
+          </p>
+        </div>
+
+        <form id="finder-form" class="w-full max-w-xl flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm">
+          <label for="location-input" class="sr-only">City or ZIP code</label>
+          <input id="location-input" type="text" placeholder="Enter city or ZIP code (e.g. 10001)" class="flex-1 px-gutter-lg py-gutter-sm rounded-full bg-white/75 backdrop-blur-md border border-silver-mid font-body text-body-md text-coke-black placeholder:text-silver-dark focus:outline-none focus:ring-2 focus:ring-coke-red focus:border-coke-red">
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-coke-red text-white font-label text-label-lg transition-colors duration-state-change hover:bg-coke-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coke-red focus-visible:ring-offset-2 shadow-sm">
+            <span data-design-text-token="label-lg">Check Availability</span>
+          </button>
+        </form>
+
+        <p id="finder-result" class="font-body text-body-md font-medium text-coke-black" hidden=""></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-coke-black text-silver-light">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="inline-flex items-baseline gap-gutter-xs">
+          <span class="font-display italic font-bold text-title-lg text-coke-red">Diet</span>
+          <span class="font-display font-extrabold text-title-lg text-coke-red tracking-tight">Coke</span>
+        </div>
+        <p class="font-body text-body-md text-silver-mid">
+          No Sugar · No Calories · Crisp Taste · 100% Recyclable Aluminum
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-lg font-label text-label-sm text-silver-mid">
+        <a href="#craft" class="hover:text-coke-red transition-colors duration-state-change">The Craft</a>
+        <a href="#flavors" class="hover:text-coke-red transition-colors duration-state-change">Flavors</a>
+        <a href="#nutrition" class="hover:text-coke-red transition-colors duration-state-change">Nutrition</a>
+        <a href="#finder" class="hover:text-coke-red transition-colors duration-state-change">Store Locator</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- UI Interactions (Tabs + Store Finder) -->
+  <script>
+    (function () {
+      var tablist = document.querySelector('[role="tablist"]');
+      if (tablist) {
+        var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
+        function activateTab(nextTab) {
+          tabs.forEach(function (tab) {
+            var selected = tab === nextTab;
+            tab.setAttribute('aria-selected', selected ? 'true' : 'false');
+            tab.setAttribute('tabindex', selected ? '0' : '-1');
+            if (selected) {
+              tab.classList.add('bg-coke-red', 'text-white');
+              tab.classList.remove('text-light-on-surface-variant');
+            } else {
+              tab.classList.remove('bg-coke-red', 'text-white');
+              tab.classList.add('text-light-on-surface-variant');
+            }
+            var panelId = tab.getAttribute('aria-controls');
+            var panel = document.getElementById(panelId);
+            if (panel) {
+              panel.hidden = !selected;
+            }
+          });
+        }
+
+        tabs.forEach(function (tab, index) {
+          tab.addEventListener('click', function () {
+            activateTab(tab);
+          });
+          tab.addEventListener('keydown', function (e) {
+            var nextIndex = null;
+            if (e.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+            if (e.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+            if (e.key === 'Home') nextIndex = 0;
+            if (e.key === 'End') nextIndex = tabs.length - 1;
+            if (nextIndex !== null) {
+              e.preventDefault();
+              activateTab(tabs[nextIndex]);
+              tabs[nextIndex].focus();
+            }
+          });
+        });
+      }
+
+      var finderForm = document.getElementById('finder-form');
+      var locationInput = document.getElementById('location-input');
+      var finderResult = document.getElementById('finder-result');
+      if (finderForm && locationInput && finderResult) {
+        finderForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var query = locationInput.value.trim() || 'your area';
+          finderResult.textContent = 'Diet Coke Original, Cherry, and Lime 12-packs are in stock at 6 participating grocers near ' + query + '.';
+          finderResult.hidden = false;
+        });
+      }
+    })();
+  </script>
+
+  <!-- Full-Bleed Smooth Scroll Background + Choreographed Text + Adaptive Glass Navbar -->
+  <script>
+    (function () {
+      'use strict';
+
+      var TOTAL_FRAMES = 96;
+      var header = document.getElementById('site-header');
+      var heroSection = document.getElementById('scroll-hero');
+      var heroSticky = document.getElementById('scroll-hero-sticky');
+      var heritageSection = document.getElementById('heritage');
+      var canvas = document.getElementById('scroll-canvas');
+      var progressBar = document.getElementById('scroll-progress-bar');
+
+      var beats = {
+        intro: document.querySelector('[data-beat="intro"]'),
+        fall: document.querySelector('[data-beat="fall"]'),
+        splash: document.querySelector('[data-beat="splash"]'),
+        splashRight: document.querySelector('[data-beat="splash-right"]'),
+        still: document.querySelector('[data-beat="still"]'),
+      };
+
+      if (!heroSection || !canvas) return;
+      var ctx = canvas.getContext('2d', { alpha: false });
+
+      var frames = new Array(TOTAL_FRAMES);
+      var loadedFlags = new Array(TOTAL_FRAMES).fill(false);
+
+      var currentFrame = 0;
+      var targetFrame = 0;
+      var lastDrawnFrame = -999;
+      var lastBeatProgress = -999;
+      var forceRedraw = true;
+
+      var canvasW = 0;
+      var canvasH = 0;
+      var coverRect = { x: 0, y: 0, w: 0, h: 0 };
+      var lastTime = performance.now();
+
+      var prefersReducedMotion =
+        window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function clamp(v, min, max) {
+        return Math.max(min, Math.min(max, v));
+      }
+
+      function smoothstep(t) {
+        var c = clamp(t, 0, 1);
+        return c * c * (3 - 2 * c);
+      }
+
+      function bandOpacity(p, startIn, peakStart, peakEnd, endOut) {
+        if (p <= startIn || p >= endOut) return 0;
+        if (p < peakStart) return (p - startIn) / (peakStart - startIn);
+        if (p <= peakEnd) return 1;
+        return 1 - (p - peakEnd) / (endOut - peakEnd);
+      }
+
+      function framePath(i) {
+        return 'frames/ezgif-frame-' + String(i + 1).padStart(3, '0') + '.jpg';
+      }
+
+      function computeCoverRect(srcW, srcH) {
+        var imgRatio = srcW / srcH;
+        var viewRatio = canvasW / Math.max(1, canvasH);
+        var drawW, drawH, offsetX, offsetY;
+
+        if (viewRatio > imgRatio) {
+          drawW = canvasW;
+          drawH = canvasW / imgRatio;
+          offsetX = 0;
+          offsetY = (canvasH - drawH) * 0.5;
+        } else {
+          drawH = canvasH;
+          drawW = canvasH * imgRatio;
+          offsetX = (canvasW - drawW) * 0.5;
+          offsetY = 0;
+        }
+        coverRect = { x: offsetX, y: offsetY, w: drawW, h: drawH };
+      }
+
+      function findNearestLoaded(index) {
+        if (loadedFlags[index]) return index;
+        for (var offset = 1; offset < TOTAL_FRAMES; offset++) {
+          if (index - offset >= 0 && loadedFlags[index - offset]) return index - offset;
+          if (index + offset < TOTAL_FRAMES && loadedFlags[index + offset]) return index + offset;
+        }
+        return -1;
+      }
+
+      function resizeCanvas() {
+        var rect = heroSticky.getBoundingClientRect();
+        var dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvasW = Math.max(1, rect.width);
+        canvasH = Math.max(1, rect.height);
+
+        canvas.width = Math.round(canvasW * dpr);
+        canvas.height = Math.round(canvasH * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = 'high';
+
+        var sampleIdx = findNearestLoaded(0);
+        if (sampleIdx !== -1) {
+          var s = frames[sampleIdx];
+          computeCoverRect(s.width || s.naturalWidth || 1280, s.height || s.naturalHeight || 720);
+        } else {
+          computeCoverRect(1280, 720);
+        }
+
+        forceRedraw = true;
+        lastBeatProgress = -999;
+        drawBlendedFrame(currentFrame);
+      }
+
+      function drawBlendedFrame(floatIndex) {
+        var clamped = clamp(floatIndex, 0, TOTAL_FRAMES - 1);
+        var lowIdx = Math.floor(clamped);
+        var highIdx = Math.min(TOTAL_FRAMES - 1, lowIdx + 1);
+        var frac = clamped - lowIdx;
+
+        var resolvedLow = findNearestLoaded(lowIdx);
+        if (resolvedLow === -1) return;
+
+        ctx.globalAlpha = 1;
+        ctx.drawImage(frames[resolvedLow], coverRect.x, coverRect.y, coverRect.w, coverRect.h);
+
+        if (frac > 0.015 && highIdx !== resolvedLow && loadedFlags[highIdx]) {
+          ctx.globalAlpha = frac;
+          ctx.drawImage(frames[highIdx], coverRect.x, coverRect.y, coverRect.w, coverRect.h);
+          ctx.globalAlpha = 1;
+        }
+
+        lastDrawnFrame = clamped;
+        forceRedraw = false;
+      }
+
+      function updateNavContrast() {
+        if (!header || !heritageSection) return;
+        var navMid = 44;
+        var hRect = heritageSection.getBoundingClientRect();
+        var overDark = hRect.top <= navMid && hRect.bottom >= navMid;
+        header.classList.toggle('is-dark', overDark);
+      }
+
+      function updateBeats(p) {
+        var isDesktop = window.innerWidth >= 1024;
+
+        // Beat 1: Opening Hero Copy (upper silver sky)
+        if (beats.intro) {
+          var a1 = smoothstep(bandOpacity(p, -0.05, 0.0, 0.11, 0.19));
+          beats.intro.style.opacity = a1.toFixed(3);
+          beats.intro.style.transform = 'translate3d(-50%, ' + ((1 - a1) * -22).toFixed(1) + 'px, 0)';
+        }
+
+        // Beat 2: Free Fall (left margin)
+        if (beats.fall) {
+          var a2 = smoothstep(bandOpacity(p, 0.20, 0.26, 0.35, 0.42));
+          var y2 = (1 - a2) * 26;
+          beats.fall.style.opacity = a2.toFixed(3);
+          beats.fall.style.transform = isDesktop
+            ? 'translate3d(0, calc(-50% + ' + y2.toFixed(1) + 'px), 0)'
+            : 'translate3d(0, ' + y2.toFixed(1) + 'px, 0)';
+        }
+
+        // Beat 3: Peak Splash Crown (split margins framing splash)
+        var a3 = smoothstep(bandOpacity(p, 0.44, 0.50, 0.63, 0.71));
+        var y3 = (1 - a3) * 26;
+        if (beats.splash) {
+          beats.splash.style.opacity = a3.toFixed(3);
+          beats.splash.style.transform = isDesktop
+            ? 'translate3d(0, calc(-50% + ' + y3.toFixed(1) + 'px), 0)'
+            : 'translate3d(0, ' + y3.toFixed(1) + 'px, 0)';
+        }
+        if (beats.splashRight) {
+          beats.splashRight.style.opacity = a3.toFixed(3);
+          beats.splashRight.style.transform = 'translate3d(0, calc(-50% + ' + (y3 * -0.65).toFixed(1) + 'px), 0)';
+        }
+
+        // Beat 4: Settled Stillness + CTAs
+        if (beats.still) {
+          var a4 = smoothstep(bandOpacity(p, 0.74, 0.81, 0.96, 1.05));
+          var y4 = (1 - a4) * 24;
+          beats.still.style.opacity = a4.toFixed(3);
+          beats.still.style.transform = isDesktop
+            ? 'translate3d(0, calc(-50% + ' + y4.toFixed(1) + 'px), 0)'
+            : 'translate3d(0, ' + y4.toFixed(1) + 'px, 0)';
+        }
+
+        if (progressBar) {
+          progressBar.style.width = (p * 100).toFixed(2) + '%';
+        }
+      }
+
+      function getScrollProgress() {
+        var scrollStart = heroSection.offsetTop;
+        var scrollEnd = heroSection.offsetTop + heroSection.offsetHeight - window.innerHeight;
+        var maxScroll = Math.max(1, scrollEnd - scrollStart);
+        return clamp((window.scrollY - scrollStart) / maxScroll, 0, 1);
+      }
+
+      function decodeSurface(img) {
+        if (typeof createImageBitmap === 'function') {
+          return createImageBitmap(img).catch(function () { return img; });
+        }
+        return Promise.resolve(img);
+      }
+
+      function preloadFrames() {
+        var order = [];
+        var seen = {};
+        function push(i) {
+          if (i >= 0 && i < TOTAL_FRAMES && !seen[i]) {
+            seen[i] = true;
+            order.push(i);
+          }
+        }
+        push(0);
+        push(TOTAL_FRAMES - 1);
+        [8, 4, 2, 1].forEach(function (step) {
+          for (var i = 0; i < TOTAL_FRAMES; i += step) push(i);
+        });
+
+        order.forEach(function (idx) {
+          var img = new Image();
+          img.decoding = 'async';
+          img.src = framePath(idx);
+          img.addEventListener('load', function () {
+            var p = typeof img.decode === 'function' ? img.decode().catch(function () {}) : Promise.resolve();
+            p.then(function () { return decodeSurface(img); }).then(function (surface) {
+              frames[idx] = surface;
+              loadedFlags[idx] = true;
+              if (idx === 0) {
+                computeCoverRect(surface.width || surface.naturalWidth || 1280, surface.height || surface.naturalHeight || 720);
+                forceRedraw = true;
+                drawBlendedFrame(currentFrame);
+              }
+            });
+          });
+        });
+      }
+
+      function tick(now) {
+        var dt = Math.min((now - lastTime) / 1000, 0.05);
+        lastTime = now;
+
+        var rawProgress = getScrollProgress();
+        targetFrame = rawProgress * (TOTAL_FRAMES - 1);
+
+        if (prefersReducedMotion) {
+          currentFrame = targetFrame;
+        } else {
+          var factor = 1 - Math.exp(-6.8 * dt);
+          var diff = targetFrame - currentFrame;
+          currentFrame = Math.abs(diff) < 0.002 ? targetFrame : currentFrame + diff * factor;
+        }
+
+        if (forceRedraw || Math.abs(currentFrame - lastDrawnFrame) > 0.001) {
+          drawBlendedFrame(currentFrame);
+        }
+
+        var smoothProgress = currentFrame / (TOTAL_FRAMES - 1);
+        if (Math.abs(smoothProgress - lastBeatProgress) > 0.00025) {
+          updateBeats(smoothProgress);
+          lastBeatProgress = smoothProgress;
+        }
+
+        updateNavContrast();
+        requestAnimationFrame(tick);
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+      window.addEventListener('load', resizeCanvas);
+      resizeCanvas();
+      updateBeats(getScrollProgress());
+      updateNavContrast();
+      preloadFrames();
+      requestAnimationFrame(tick);
+    })();
+  </script>
+
+</body></html>

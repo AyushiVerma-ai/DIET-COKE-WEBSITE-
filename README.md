@@ -14,8 +14,8 @@ A sleek, scroll-driven Diet Coke product showcase built with a brushed silver, j
 
 ```text
 ├── index.html      # Main website & inline scroll animation engine
-├── frames/         # 96 HD JPEG animation frames (1280×720)
-├── images/         # Showcase photography (image_1.png – image_3.png)
+├── frames/         # 96 optimized JPEG animation frames (1024×576, ~3.3 MB total)
+├── images/         # Optimized showcase photography (image_1.jpg – image_3.jpg)
 ├── vercel.json     # Vercel routing & immutable asset caching headers
 ├── serve.ps1       # Lightweight local PowerShell dev server (Windows)
 └── .gitignore

@@ -230,10 +230,17 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         inset 0 1px 0 rgba(255, 255, 255, 0.95);
     }
 
+    /* Prevent horizontal bounce without breaking position: sticky on iOS Safari */
+    html, body {
+      overflow-x: clip;
+      -webkit-tap-highlight-color: transparent;
+    }
+
     /* Full-bleed sticky scroll canvas */
     .scroll-stage-sticky {
       transform: translateZ(0);
       will-change: transform;
+      touch-action: pan-y;
     }
     #scroll-canvas {
       position: absolute;
@@ -242,7 +249,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       height: 100%;
       display: block;
       transform: translateZ(0);
-      will-change: contents;
+      touch-action: pan-y;
     }
 
     /* Subtle silver edge scrims that keep the centered can crystal clear */
@@ -250,6 +257,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       background:
         linear-gradient(180deg, rgba(230, 230, 229, 0.34) 0%, transparent 24%, transparent 78%, rgba(230, 230, 229, 0.22) 100%),
         linear-gradient(90deg, rgba(230, 230, 229, 0.48) 0%, transparent 34%, transparent 66%, rgba(230, 230, 229, 0.40) 100%);
+    }
+
+    @media (max-width: 1023px) {
+      .stage-scrim {
+        background:
+          linear-gradient(180deg, rgba(230, 230, 229, 0.55) 0%, transparent 26%, transparent 76%, rgba(0, 0, 0, 0.28) 100%);
+      }
     }
 
     /* Scroll-linked editorial text layers */
@@ -281,14 +295,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     @media (max-width: 1023px) {
       .beat-edge-mobile {
         top: auto !important;
-        bottom: 28px !important;
-        left: 20px !important;
-        right: 20px !important;
+        bottom: 22px !important;
+        left: 16px !important;
+        right: 16px !important;
         max-width: none !important;
-        padding: 18px 22px;
+        padding: 16px 18px;
         border-radius: 18px;
-        background: linear-gradient(135deg, rgba(230, 230, 229, 0.84), rgba(255, 255, 255, 0.72));
-        border: 1px solid rgba(167, 167, 167, 0.8);
+        background: linear-gradient(135deg, rgba(230, 230, 229, 0.88), rgba(255, 255, 255, 0.78));
+        border: 1px solid rgba(167, 167, 167, 0.82);
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
         backdrop-filter: blur(18px);
         -webkit-backdrop-filter: blur(18px);
       }
@@ -305,11 +320,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 <body class="bg-silver-light text-coke-black font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
   <!-- Floating Frosted Glass Navigation Bar -->
-  <header id="site-header" class="glass-nav fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[min(1240px,calc(100%-28px))] rounded-full">
-    <div class="px-gutter-lg py-2.5 flex items-center justify-between gap-gutter-lg">
-      <a href="#top" class="inline-flex items-baseline gap-gutter-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coke-red rounded-full px-1">
-        <span class="font-display italic font-bold text-headline-md text-coke-red">Diet</span>
-        <span class="font-display font-extrabold text-headline-md text-coke-red tracking-tight">Coke</span>
+  <header id="site-header" class="glass-nav fixed top-3 sm:top-4 left-1/2 -translate-x-1/2 z-50 w-[min(1240px,calc(100%-20px))] sm:w-[min(1240px,calc(100%-28px))] rounded-full">
+    <div class="px-4 sm:px-gutter-lg py-2 sm:py-2.5 flex items-center justify-between gap-2 sm:gap-gutter-lg">
+      <a href="#top" class="inline-flex items-baseline gap-gutter-xs shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coke-red rounded-full px-1">
+        <span class="font-display italic font-bold text-[22px] sm:text-headline-md text-coke-red leading-none">Diet</span>
+        <span class="font-display font-extrabold text-[22px] sm:text-headline-md text-coke-red tracking-tight leading-none">Coke</span>
       </a>
 
       <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xs">
@@ -319,10 +334,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <a href="#heritage" class="glass-nav-link px-4 py-1.5 rounded-full font-label text-label-lg">Since 1982</a>
       </nav>
 
-      <div class="flex items-center gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm shrink-0">
         <!-- COMPONENT: button-with-icon -->
-        <a href="#finder" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2 rounded-full bg-coke-red text-white font-label text-label-lg transition-colors duration-state-change hover:bg-coke-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coke-red focus-visible:ring-offset-2 shadow-sm">
-          <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+        <a href="#finder" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-1.5 sm:gap-gutter-sm px-3.5 sm:px-5 py-1.5 sm:py-2 rounded-full bg-coke-red text-white font-label text-[12px] sm:text-label-lg whitespace-nowrap transition-colors duration-state-change hover:bg-coke-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-coke-red focus-visible:ring-offset-2 shadow-sm">
+          <span class="material-symbols-outlined text-[15px] sm:text-title-md" aria-hidden="true">location_on</span>
           <span data-design-text-token="label-lg">Find Near You</span>
         </a>
       </div>
@@ -332,8 +347,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <main id="top" class="flex-1">
 
     <!-- Full-Bleed Scroll Background Animation (extends right behind the glass navbar) -->
-    <section id="scroll-hero" class="relative h-[420vh] bg-silver-light border-b border-silver-mid" aria-label="Diet Coke falling and splashing experience">
-      <div id="scroll-hero-sticky" class="scroll-stage-sticky sticky top-0 h-[100svh] w-full overflow-hidden">
+    <section id="scroll-hero" class="relative h-[260vh] lg:h-[420vh] bg-silver-light border-b border-silver-mid" aria-label="Diet Coke falling and splashing experience">
+      <div id="scroll-hero-sticky" class="scroll-stage-sticky sticky top-0 h-[100lvh] lg:h-[100svh] w-full overflow-hidden">
 
         <!-- Full-bleed background canvas -->
         <canvas id="scroll-canvas"></canvas>
@@ -342,7 +357,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="stage-scrim pointer-events-none absolute inset-0 z-10" aria-hidden="true"></div>
 
         <!-- Beat 1: Opening Hero Copy (upper silver sky) -->
-        <div data-beat="intro" class="scroll-beat top-[16%] lg:top-[18%] left-1/2 w-[min(780px,90vw)] text-center flex flex-col items-center gap-gutter-md">
+        <div data-beat="intro" class="scroll-beat top-[14%] lg:top-[18%] left-1/2 w-[min(780px,92vw)] px-2 text-center flex flex-col items-center gap-3 sm:gap-gutter-md">
           <span class="font-label text-label-sm uppercase text-coke-red tracking-[0.22em]">NO SUGAR · NO CALORIES · CRISP TASTE</span>
           <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-coke-black text-glow text-balance">
             Iconic Crispness. <span class="italic text-coke-red">Zero</span> Compromise.
@@ -426,7 +441,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
         <div class="lg:col-span-6">
           <div class="silver-card rounded-xl overflow-hidden p-1.5">
-            <img src="images/image_1.jpg" loading="lazy" decoding="async" alt="Crystal-clear highball glass filled with sparkling Diet Coke over ice cubes" class="w-full h-96 object-cover rounded-[18px]">
+            <img src="images/image_1.jpg" loading="lazy" decoding="async" alt="Crystal-clear highball glass filled with sparkling Diet Coke over ice cubes" class="w-full h-64 sm:h-96 object-cover rounded-[18px]">
           </div>
         </div>
 
@@ -659,7 +674,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <div class="lg:col-span-7">
           <div class="rounded-xl overflow-hidden border border-silver-dark/50 shadow-2xl">
-            <img src="images/image_3.jpg" loading="lazy" decoding="async" alt="Chilled Diet Coke silver can resting on a modern brushed-steel table next to a glass of ice" class="w-full h-80 object-cover">
+            <img src="images/image_3.jpg" loading="lazy" decoding="async" alt="Chilled Diet Coke silver can resting on a modern brushed-steel table next to a glass of ice" class="w-full h-56 sm:h-80 object-cover">
           </div>
         </div>
       </div>
@@ -806,13 +821,17 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       var lastBeatProgress = -999;
       var forceRedraw = true;
 
-      var canvasW = 0;
-      var canvasH = 0;
-      var coverRect = { x: 0, y: 0, w: 0, h: 0 };
-      var lastTime = performance.now();
-
+      var isMobile = window.matchMedia && window.matchMedia('(max-width: 1023px)').matches;
       var prefersReducedMotion =
         window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      var canvasW = 0;
+      var canvasH = 0;
+      var lastResizeW = 0;
+      var lastResizeH = 0;
+      var drawRect = { x: 0, y: 0, w: 0, h: 0 };
+      var isPortraitFrame = false;
+      var lastTime = performance.now();
 
       function clamp(v, min, max) {
         return Math.max(min, Math.min(max, v));
@@ -834,23 +853,34 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         return 'frames/ezgif-frame-' + String(i + 1).padStart(3, '0') + '.jpg?v=2';
       }
 
-      function computeCoverRect(srcW, srcH) {
+      function computeDrawRect(srcW, srcH) {
         var imgRatio = srcW / srcH;
         var viewRatio = canvasW / Math.max(1, canvasH);
         var drawW, drawH, offsetX, offsetY;
 
-        if (viewRatio > imgRatio) {
-          drawW = canvasW;
-          drawH = canvasW / imgRatio;
-          offsetX = 0;
-          offsetY = (canvasH - drawH) * 0.5;
-        } else {
-          drawH = canvasH;
-          drawW = canvasH * imgRatio;
+        if (viewRatio < 0.9) {
+          // Portrait phone mode: show full Diet Coke can & splash crown with seamless vertical extension
+          isPortraitFrame = true;
+          drawW = canvasW * 1.34;
+          drawH = drawW / imgRatio;
           offsetX = (canvasW - drawW) * 0.5;
-          offsetY = 0;
+          offsetY = (canvasH - drawH) * 0.52;
+        } else {
+          // Landscape / desktop: full-bleed cover
+          isPortraitFrame = false;
+          if (viewRatio > imgRatio) {
+            drawW = canvasW;
+            drawH = canvasW / imgRatio;
+            offsetX = 0;
+            offsetY = (canvasH - drawH) * 0.5;
+          } else {
+            drawH = canvasH;
+            drawW = canvasH * imgRatio;
+            offsetX = (canvasW - drawW) * 0.5;
+            offsetY = 0;
+          }
         }
-        coverRect = { x: offsetX, y: offsetY, w: drawW, h: drawH };
+        drawRect = { x: offsetX, y: offsetY, w: drawW, h: drawH };
       }
 
       function findNearestLoaded(index) {
@@ -862,11 +892,37 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         return -1;
       }
 
-      function resizeCanvas() {
+      function findPrevLoaded(index) {
+        for (var i = index; i >= 0; i--) {
+          if (loadedFlags[i]) return i;
+        }
+        return -1;
+      }
+
+      function findNextLoaded(index) {
+        for (var i = index; i < TOTAL_FRAMES; i++) {
+          if (loadedFlags[i]) return i;
+        }
+        return -1;
+      }
+
+      function resizeCanvas(force) {
         var rect = heroSticky.getBoundingClientRect();
-        var dpr = Math.min(window.devicePixelRatio || 1, 2);
-        canvasW = Math.max(1, rect.width);
-        canvasH = Math.max(1, rect.height);
+        var nextW = Math.max(1, Math.round(rect.width));
+        var nextH = Math.max(1, Math.round(rect.height));
+
+        // Ignore tiny height shifts caused by mobile URL bar collapsing/expanding
+        if (!force && nextW === lastResizeW && Math.abs(nextH - lastResizeH) < 120) {
+          return;
+        }
+
+        lastResizeW = nextW;
+        lastResizeH = nextH;
+        isMobile = window.innerWidth < 1024;
+
+        var dpr = Math.min(window.devicePixelRatio || 1, isMobile ? 1.5 : 2);
+        canvasW = nextW;
+        canvasH = nextH;
 
         canvas.width = Math.round(canvasW * dpr);
         canvas.height = Math.round(canvasH * dpr);
@@ -877,9 +933,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         var sampleIdx = findNearestLoaded(0);
         if (sampleIdx !== -1) {
           var s = frames[sampleIdx];
-          computeCoverRect(s.width || s.naturalWidth || 1280, s.height || s.naturalHeight || 720);
+          computeDrawRect(s.width || s.naturalWidth || 1024, s.height || s.naturalHeight || 576);
         } else {
-          computeCoverRect(1280, 720);
+          computeDrawRect(1024, 576);
         }
 
         forceRedraw = true;
@@ -887,21 +943,41 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         drawBlendedFrame(currentFrame);
       }
 
+      function drawFrameWithPortraitFill(surface) {
+        if (isPortraitFrame) {
+          var sw = surface.width || surface.naturalWidth || 1024;
+          var sh = surface.height || surface.naturalHeight || 576;
+          // Extend the exact top sky row & bottom table row pixel-for-pixel (zero visible seam!)
+          var topH = Math.max(0, drawRect.y + 2);
+          if (topH > 0) {
+            ctx.drawImage(surface, 0, 0, sw, 6, drawRect.x, 0, drawRect.w, topH);
+          }
+          var botStart = drawRect.y + drawRect.h - 2;
+          var botH = Math.max(0, canvasH - botStart);
+          if (botH > 0) {
+            ctx.drawImage(surface, 0, sh - 6, sw, 6, drawRect.x, botStart, drawRect.w, botH);
+          }
+        }
+        ctx.drawImage(surface, drawRect.x, drawRect.y, drawRect.w, drawRect.h);
+      }
+
       function drawBlendedFrame(floatIndex) {
         var clamped = clamp(floatIndex, 0, TOTAL_FRAMES - 1);
-        var lowIdx = Math.floor(clamped);
-        var highIdx = Math.min(TOTAL_FRAMES - 1, lowIdx + 1);
-        var frac = clamped - lowIdx;
+        var prevIdx = findPrevLoaded(Math.floor(clamped));
+        var nextIdx = findNextLoaded(Math.ceil(clamped));
 
-        var resolvedLow = findNearestLoaded(lowIdx);
-        if (resolvedLow === -1) return;
+        if (prevIdx === -1 && nextIdx === -1) return;
+        if (prevIdx === -1) prevIdx = nextIdx;
+        if (nextIdx === -1) nextIdx = prevIdx;
+
+        var frac = nextIdx === prevIdx ? 0 : clamp((clamped - prevIdx) / (nextIdx - prevIdx), 0, 1);
 
         ctx.globalAlpha = 1;
-        ctx.drawImage(frames[resolvedLow], coverRect.x, coverRect.y, coverRect.w, coverRect.h);
+        drawFrameWithPortraitFill(frames[prevIdx]);
 
-        if (frac > 0.015 && highIdx !== resolvedLow && loadedFlags[highIdx]) {
+        if (frac > 0.015 && nextIdx !== prevIdx) {
           ctx.globalAlpha = frac;
-          ctx.drawImage(frames[highIdx], coverRect.x, coverRect.y, coverRect.w, coverRect.h);
+          drawFrameWithPortraitFill(frames[nextIdx]);
           ctx.globalAlpha = 1;
         }
 
@@ -974,7 +1050,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       }
 
       function decodeSurface(img) {
-        if (typeof createImageBitmap === 'function') {
+        // Keep mobile memory lean by using browser-managed HTMLImageElement decoding
+        if (!isMobile && typeof createImageBitmap === 'function') {
           return createImageBitmap(img).catch(function () { return img; });
         }
         return Promise.resolve(img);
@@ -991,13 +1068,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         }
         push(0);
         push(TOTAL_FRAMES - 1);
-        [8, 4, 2, 1].forEach(function (step) {
+        // On mobile phones, load 48 evenly-spaced frames (~1.65 MB total) and crossfade smoothly between them
+        var steps = isMobile ? [8, 4, 2] : [8, 4, 2, 1];
+        steps.forEach(function (step) {
           for (var i = 0; i < TOTAL_FRAMES; i += step) push(i);
         });
 
         var cursor = 0;
         var active = 0;
-        var MAX_CONCURRENT = 6;
+        var MAX_CONCURRENT = isMobile ? 4 : 6;
 
         function pump() {
           while (active < MAX_CONCURRENT && cursor < order.length) {
@@ -1021,10 +1100,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               frames[idx] = surface;
               loadedFlags[idx] = true;
               if (idx === 0) {
-                computeCoverRect(surface.width || surface.naturalWidth || 1024, surface.height || surface.naturalHeight || 576);
+                computeDrawRect(surface.width || surface.naturalWidth || 1024, surface.height || surface.naturalHeight || 576);
                 forceRedraw = true;
                 drawBlendedFrame(currentFrame);
-              } else if (Math.abs(idx - currentFrame) < 1.5) {
+              } else if (Math.abs(idx - currentFrame) < 3) {
                 forceRedraw = true;
               }
             }
@@ -1079,9 +1158,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         requestAnimationFrame(tick);
       }
 
-      window.addEventListener('resize', resizeCanvas);
-      window.addEventListener('load', resizeCanvas);
-      resizeCanvas();
+      window.addEventListener('resize', function () { resizeCanvas(false); });
+      window.addEventListener('orientationchange', function () { setTimeout(function () { resizeCanvas(true); }, 180); });
+      window.addEventListener('load', function () { resizeCanvas(true); });
+      resizeCanvas(true);
       updateBeats(getScrollProgress());
       updateNavContrast();
       preloadFrames();
